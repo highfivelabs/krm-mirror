@@ -12,6 +12,9 @@ ack-extensions/crds
 charts/aso-extensions
 aso-extensions/manager
 aso-extensions/crds
+charts/anthropic-krm-extensions
+anthropic-krm-extensions/manager
+anthropic-krm-extensions/crds
 charts/cloudflare-krm-extensions
 cloudflare-krm-extensions/manager
 cloudflare-krm-extensions/crds
