@@ -54,3 +54,6 @@ snowflake-krm-extensions/crds
 charts/vault-krm-extensions
 vault-krm-extensions/manager
 vault-krm-extensions/crds
+# Library charts (factory package library, BND-52): Helm library charts that
+# other charts depend on.
+charts/hfl-common
