@@ -1,9 +1,10 @@
 # Paths under us-central1-docker.pkg.dev/highfivelabs-prd/krm to copy to
 # ghcr.io/highfivelabs/krm, one per line. Managed by tf-infra
 # (terragrunt/prod/github/files/krm-mirror); change it there, not here.
+# Upstream projects' own images are not copied: their base layers carry GPL
+# packages, and Config Connector's operator carries MPL code (HFL-1167). The
+# charts pull them from gcr.io and registry.k8s.io, by digest.
 charts/config-connector
-upstream/config-connector/operator
-upstream/kubernetes/kubectl
 # Our extensions (factory package extension, HFL-733): each repository's
 # chart, its controller image and its CRD image.
 charts/ack-extensions
