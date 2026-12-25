@@ -9,6 +9,29 @@ charts/config-connector
 # chart, its controller image and its CRD image.
 charts/ack-extensions
 ack-extensions/operator
+ack-extensions/cloudcontrol-manager
+ack-extensions/applicationautoscaling-controller
+ack-extensions/autoscaling-controller
+ack-extensions/cloudtrail-controller
+ack-extensions/cloudwatchlogs-controller
+ack-extensions/ec2-controller
+ack-extensions/ecr-controller
+ack-extensions/efs-controller
+ack-extensions/elasticache-controller
+ack-extensions/elbv2-controller
+ack-extensions/eventbridge-controller
+ack-extensions/iam-controller
+ack-extensions/kms-controller
+ack-extensions/lakeformation-controller
+ack-extensions/lambda-controller
+ack-extensions/organizations-controller
+ack-extensions/pinpoint-controller
+ack-extensions/rds-controller
+ack-extensions/redshift-controller
+ack-extensions/s3-controller
+ack-extensions/s3control-controller
+ack-extensions/scheduler-controller
+ack-extensions/wafv2-controller
 ack-extensions/crds
 charts/aso-extensions
 aso-extensions/manager
@@ -24,6 +47,7 @@ cloudflare-krm-extensions/manager
 cloudflare-krm-extensions/crds
 charts/config-connector-extensions
 config-connector-extensions/operator
+config-connector-extensions/manager
 config-connector-extensions/crds
 charts/confluent-krm-extensions
 confluent-krm-extensions/manager
